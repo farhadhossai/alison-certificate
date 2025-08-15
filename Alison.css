@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Learner Verification</title>
+  <style>
+    :root{--green:#0f9d58;--teal:#0d9488;--blue:#0277bd;--muted:#64748b}
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f7fb; color: #0f172a; }
+    header { background: linear-gradient(90deg, var(--teal), var(--blue)); color: white; padding: 10px 20px; display: flex; align-items: center; gap:16px; }
+    header .logo { font-size: 16px; font-weight: 700; }
+    header nav { display:flex; gap:12px; align-items:center; margin-left:10px; }
+    header nav a { color: white; text-decoration: none; font-weight:500; font-size:14px }
+    header .profile { margin-left:auto; font-weight:700 }
+    .container { max-width: 980px; margin: 20px auto; padding: 0 20px; }
+    .card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 6px 18px rgba(2,6,23,0.06); margin-bottom: 20px; border-top: 4px solid var(--teal); }
+    h1, h2, h3 { margin: 0 0 10px 0; color: var(--blue); }
+    p{color:var(--muted);line-height:1.6}
+    .meta { margin: 12px 0; display:grid; grid-template-columns:1fr; gap:8px }
+    .meta div{background:#f8fafc;padding:10px;border-radius:6px;border:1px solid #eef2f6}
+
+    .info-grid{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+    .info-box{flex:1 1 220px;background:linear-gradient(180deg,#ffffff,#f8fffb);border:1px solid #e6f6f2;padding:16px;border-radius:10px;display:flex;gap:12px;align-items:center}
+    .info-box .left{width:72px;height:72px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-weight:900;font-size:24px;color:white}
+    .score-left{background: var(--green);}
+    .cpd-left{background:linear-gradient(180deg,var(--teal),var(--blue))}
+    .info-box .content{flex:1}
+    .info-box .content h3{margin:0 0 6px 0;font-size:15px;color:#0f172a}
+    .info-box .content p{margin:0;color:var(--muted);font-size:14px}
+
+    ul{padding-left:20px;margin:0}
+
+    @media(max-width:680px){
+      header nav{display:none}
+      .info-grid{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">Free Online Courses, Classes and Tutorials</div>
+  <nav>
+    <a href="#">Explore Courses</a>
+    <a href="#">Claim Your Certificates</a>
+    <a href="#">Find Jobs & Careers</a>
+    <a href="#">More</a>
+    <a href="#">LMS</a>
+    <a href="#">Continue Learning</a>
+  </nav>
+  <div class="profile">FARHAD HOSEN</div>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h1>Your Learner Verification</h1>
+    <p>This is to verify that <strong>Farhad Hosen</strong> has completed the course <strong>Adobe After Effects: Soul Astral and Morbius Teleportation Effects</strong> on Alison.</p>
+
+    <div class="meta">
+      <div><strong>Farhad Hosen</strong></div>
+      <div>Alison ID: 454348759956</div>
+      <div>Course Completed: Adobe After Effects: Soul Astral and Morbius Teleportation Effects</div>
+      <div>Date Of Completion: 17th September 2021</div>
+      <div>Email: edwardfarhad00@gmail.com</div>
+      <div>Total Study Time: 3-4 Avg Hours</div>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-box">
+        <div class="left score-left">95%</div>
+        <div class="content">
+          <h3>Final Assessment Score</h3>
+          <p>Alison courses require at least <strong>80%</strong> to pass the final assessment</p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <div class="left cpd-left">0-3h</div>
+        <div class="content">
+          <h3>CPD Hours Completed</h3>
+          <p>CPD approved learning hours completed through this course</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Modules Completed</h2>
+    <ul>
+      <li>Module 1: Soul Astral and Morbius Teleportation Effect - completed</li>
+      <li>1. Learning Outcomes - completed</li>
+      <li>2. Soul Astral Projection Effect - Doctor Strange - completed</li>
+      <li>3. Astral Projection and Soul Train Effect - completed</li>
+      <li>4. Morbius Teleportation VFX for Beginners - completed</li>
+      <li>5. Lesson Summary - completed</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
